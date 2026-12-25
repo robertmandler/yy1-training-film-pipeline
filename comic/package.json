@@ -1,0 +1,19 @@
+{
+  "name": "esp-fly-comic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ESP-FLY comic bench course - film two, rendered with Remotion. Separate project from ../film on purpose.",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  }
+}

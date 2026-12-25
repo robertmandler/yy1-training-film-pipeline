@@ -1,0 +1,14 @@
+﻿node_modules/
+__pycache__/
+*.pyc
+*.bak*
+*.log
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+film/src/specs.js
+comic/src/specs.js
+film/public/
+comic/public/

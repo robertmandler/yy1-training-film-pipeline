@@ -1,9 +1,13 @@
-﻿# YY1 training film pipeline
+# YY1 training film pipeline
 
 Code that builds narrated training films for running a NeoDen YY1 pick-and-place
 machine, using one small board (the open-source ESP-FLY drone board) as the worked
 example. Directed by Robert Mandler (Delia Distributing Inc). The code was written
 with Claude; every scene, correction and re-cut was specified and reviewed by me.
+
+![A frame from the 3D pick-height chapter: the nozzle stopped half a millimetre above the part](docs/pick-height.jpg)
+
+*A frame from chapter 6 of the 3D remake, rendered in Blender by this pipeline.*
 
 Public result: the full course, 2 h 08 min, 23 segments -
 https://www.youtube.com/watch?v=6Rn-jzPR6t4

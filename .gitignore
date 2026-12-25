@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 __pycache__/
 *.pyc
 *.bak*
@@ -12,3 +12,5 @@ film/src/specs.js
 comic/src/specs.js
 film/public/
 comic/public/
+!docs/*.jpg
+!docs/*.png

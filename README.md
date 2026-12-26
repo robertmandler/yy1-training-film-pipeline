@@ -12,6 +12,9 @@ with Claude; every scene, correction and re-cut was specified and reviewed by me
 Public result: the full course, corrected edition, 2 h 01 min, 22 chapters -
 https://www.youtube.com/watch?v=KUaB4gYI_gE
 
+The 3D remake, 37 min, 13 chapters -
+https://www.youtube.com/watch?v=Vi6TqRR3R9Y
+
 The first edition (2 h 08 min, 23 segments) stays online:
 https://www.youtube.com/watch?v=6Rn-jzPR6t4
 
